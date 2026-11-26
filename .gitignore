@@ -40,4 +40,3 @@ scripts/remove-access.ts
 
 # env files
 !.env.example
-config.bat
